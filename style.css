@@ -1,0 +1,67 @@
+html {
+            scroll-behavior: smooth;
+        }
+/* Default Transparent Navbar */
+#navbar {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    padding: 14px 30px;
+}
+
+/* Light navbar on scroll (use dark font color) */
+.navbar-scrolled {
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    color: #1A1A1A;
+}
+
+/* Default link */
+.nav-link {
+    color: #1A1A1A;
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.nav-link:hover {
+    color: #E75480;
+}
+
+/* Active link */
+.nav-link.active {
+    color: #E75480;
+    font-weight: 600;
+}
+
+/* Icons */
+.nav-icon {
+    color: #1A1A1A;
+    transition: all 0.3s ease;
+}
+
+.nav-icon:hover {
+    color: #E75480;
+}
+
+/* When navbar dark */
+.navbar-scrolled .nav-link,
+.navbar-scrolled .nav-icon,
+.navbar-scrolled #brand {
+    color: #1A1A1A;
+}
+
+/* Keep the active link highlighted on dark navbar */
+.navbar-scrolled .nav-link.active {
+    color: #E75480;
+    font-weight: 700;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+
+

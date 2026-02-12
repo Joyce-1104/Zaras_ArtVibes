@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ZARA'S ARTVIBES</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Zara's Art Portfolio">
+<meta property="og:description" content="Custom portrait, landscape & mandala artworks crafted with passion.">
+<meta property="og:image" content="https://yourdomain.com/images/preview.jpeg">
+<meta property="og:url" content="https://yourdomain.com">
+<meta name="twitter:card" content="summary_large_image">
+
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN (Use build version in production) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        blush: '#FFF6F9',
+                        roseSoft: '#FFE9F0',
+                        roseAccent: '#E75480',
+                        darkHeading: '#1A1A1A',
+                        darkText: '#3A3A3A'
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+  emailjs.init("UPGjdzprCJVJcgTP-");
+})();
+</script>
+
+</head>
+
+<body class="bg-blush font-body text-darkText">
+
+
+<!-- ================= NAVBAR ================= -->
+<nav id="navbar"
+     class="fixed top-5 left-1/2 -translate-x-1/2 w-[90%] max-w-6xl 
+            rounded-full transition-all duration-500 z-50">
+
+
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+        <!-- Left: Brand -->
+        <div id="brand"
+             class="text-2xl font-heading transition-colors duration-500">
+            ZARA'S ART
+        </div>
+
+        <!-- Center: Menu -->
+        <div class="hidden md:flex space-x-10 font-medium">
+
+            <a href="#home" class="nav-link relative">HOME</a>
+            <a href="#services" class="nav-link relative">SERVICES</a>
+            <a href="#gallery" class="nav-link relative">GALLERY</a>
+            <a href="#contact" class="nav-link relative">CONTACT</a>
+
+        </div>
+
+        <!-- Right: Icons -->
+        <div class="flex space-x-6">
+            <a href="https://www.instagram.com/zaras_artvibes" target="_blank" class="nav-icon" ><img src="images/instagram.png"
+         alt="Instagram"
+         class="w-6 h-6 object-contain"></a>
+        </div>
+
+    </div>
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+<section id="home" class="min-h-screen flex items-center pt-32">
+
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+
+        <!-- LEFT: TEXT -->
+        <div class="max-w-xl">
+
+            <h1 class="text-4xl md:text-5xl font-heading text-darkHeading leading-tight mb-6">
+                Hello, I'm <span class="text-roseAccent">Zara</span> —
+                An Artist Who Blends Emotions With Colors.
+            </h1>
+
+            <p class="text-base md:text-lg text-darkText leading-relaxed mb-6">
+                Art has been part of my life since 6th grade. From school sketches
+                to rediscovering creativity during lockdown, my journey has been
+                filled with passion, pauses, and powerful comebacks.
+            </p>
+
+            <p class="text-base md:text-lg text-darkText leading-relaxed mb-8">
+                What began as a hobby has grown into a purpose — to create,
+                inspire, and express through meaningful handcrafted artwork.
+            </p>
+
+            <a href="#gallery"
+               class="inline-block bg-roseAccent text-white px-8 py-3 rounded-full shadow-md hover:opacity-90 transition">
+               View Collection
+            </a>
+
+        </div>
+
+        <!-- RIGHT: IMAGE -->
+        <div class="flex justify-center md:justify-end">
+            <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968"
+                 alt="Artwork"
+                 class="w-full max-w-md rounded-3xl shadow-xl"
+                 loading="eager">
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= SERVICES SECTION ================= -->
+<section id="services" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <h2 class="text-4xl font-heading text-center text-darkHeading mb-4">
+            Creative Offerings!...
+        </h2>
+
+        <p class="text-center text-darkText mb-16 max-w-2xl mx-auto">
+            Personalized portrait and landscape artworks crafted in various mediums,
+            available in custom sizes tailored to your vision.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-10">
+
+            <!-- Portraits -->
+            <div class="bg-blush p-8 rounded-3xl shadow-md hover:shadow-xl transition">
+                <h3 class="text-xl font-heading text-darkHeading mb-3">
+                    Portrait Sketches
+                </h3>
+                <p class="text-sm text-darkText">
+                    Custom portraits in graphite, charcoal, color pencil,
+                    and acrylic — available in any page size.
+                </p>
+            </div>
+
+            <!-- Landscapes -->
+            <div class="bg-blush p-8 rounded-3xl shadow-md hover:shadow-xl transition">
+                <h3 class="text-xl font-heading text-darkHeading mb-3">
+                    Landscape Art
+                </h3>
+                <p class="text-sm text-darkText">
+                    Scenic and emotional landscapes created using watercolor,
+                    oil pastels, and acrylic techniques.
+                </p>
+            </div>
+
+            <!-- Mandala & Mixed Media -->
+            <div class="bg-blush p-8 rounded-3xl shadow-md hover:shadow-xl transition">
+                <h3 class="text-xl font-heading text-darkHeading mb-3">
+                    Mandala & Mixed Media
+                </h3>
+                <p class="text-sm text-darkText">
+                    Intricate mandala designs and expressive artworks
+                    crafted with charcoal, color pencils, and fine detailing.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Medium List -->
+<div class="mt-20 text-center">
+
+    <h4 class="font-heading text-2xl md:text-3xl text-darkHeading mb-8">
+        Mediums I Work With,
+    </h4>
+
+    <div class="flex flex-wrap justify-center gap-4">
+
+        <span class="px-6 py-2 bg-white border border-roseAccent text-darkHeading rounded-full shadow-sm font-medium">
+            GRAPHITE
+        </span>
+
+        <span class="px-6 py-2 bg-white border border-roseAccent text-darkHeading rounded-full shadow-sm font-medium">
+            CHARCOAL
+        </span>
+
+        <span class="px-6 py-2 bg-white border border-roseAccent text-darkHeading rounded-full shadow-sm font-medium">
+            COLOR PENCIL
+        </span>
+
+        <span class="px-6 py-2 bg-white border border-roseAccent text-darkHeading rounded-full shadow-sm font-medium">
+            OIL PASTELS
+        </span>
+
+        <span class="px-6 py-2 bg-white border border-roseAccent text-darkHeading rounded-full shadow-sm font-medium">
+            WATERCOLOR
+        </span>
+
+        <span class="px-6 py-2 bg-white border border-roseAccent text-darkHeading rounded-full shadow-sm font-medium">
+            ACRYLIC
+        </span>
+
+        <span class="px-6 py-2 bg-white border border-roseAccent text-darkHeading rounded-full shadow-sm font-medium">
+            MANDALA DESIGNS
+        </span>
+
+    </div>
+
+</div>
+
+
+    </div>
+</section>
+
+<!-- ================= GALLERY SECTION ================= -->
+<section id="gallery" class="py-28 bg-roseSoft overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <h2 class="text-4xl font-heading text-center text-darkHeading mb-20">
+            Gallery!...
+        </h2>
+
+        <div class="relative">
+
+            <div id="slider"
+     class="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar">
+</div>
+
+
+            <!-- Left Button -->
+            <button onclick="slideLeft()"
+                class="absolute left-0 top-1/2 -translate-y-1/2 bg-white shadow-lg p-3 rounded-full hover:bg-roseAccent hover:text-white transition">
+                ◀
+            </button>
+
+            <!-- Right Button -->
+            <button onclick="slideRight()"
+                class="absolute right-0 top-1/2 -translate-y-1/2 bg-white shadow-lg p-3 rounded-full hover:bg-roseAccent hover:text-white transition">
+                ▶
+            </button>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="py-24 bg-white">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+
+        <h2 class="text-4xl font-heading text-darkHeading mb-6">
+            Let’s Create Something Beautiful!...
+        </h2>
+
+        <p class="mb-8">
+            Interested in custom artwork? Reach out for commissions and collaborations.
+        </p>
+
+        <button onclick="openModal()"
+        class="bg-roseAccent text-white px-10 py-4 rounded-full shadow-md hover:opacity-90 transition">
+        CONTACT ME
+        </button>
+
+
+    </div>
+</section>
+<!-- ================= CONTACT MODAL ================= -->
+<div id="contactModal"
+     class="fixed inset-0 bg-black bg-opacity-40 hidden items-center justify-center z-50">
+
+    <div class="bg-white w-[90%] max-w-lg p-8 rounded-3xl shadow-2xl relative">
+
+        <!-- Close Button -->
+        <button onclick="closeModal()"
+            class="absolute top-4 right-5 text-gray-500 text-xl">×</button>
+
+        <h3 class="text-2xl font-heading text-darkHeading mb-6 text-center">
+            Commission Request
+        </h3>
+
+        <form id="contactForm"  method="POST" class="space-y-4">
+
+            <!-- Name -->
+            <input type="text" name="name" placeholder="Your Name *"
+                required
+                class="w-full border border-gray-300 p-3 rounded-xl focus:outline-none focus:border-roseAccent">
+
+            <!-- Mobile -->
+            <input type="tel" name="mobile" placeholder="Mobile Number"
+                class="w-full border border-gray-300 p-3 rounded-xl focus:outline-none focus:border-roseAccent">
+
+            <!-- WhatsApp -->
+            <input type="tel" name="whatsapp" placeholder="WhatsApp Number *"
+                required
+                class="w-full border border-gray-300 p-3 rounded-xl focus:outline-none focus:border-roseAccent">
+
+            <!-- Email -->
+            <input type="email" name="email" placeholder="Gmail Address "
+                
+                class="w-full border border-gray-300 p-3 rounded-xl focus:outline-none focus:border-roseAccent">
+
+            <!-- Art Type -->
+            <select name="art_type" required
+                class="w-full border border-gray-300 p-3 rounded-xl focus:outline-none focus:border-roseAccent">
+                <option value="">Select Art Type *</option>
+                <option>Portrait</option>
+                <option>Landscape</option>
+                <option>Mandala</option>
+                <option>Custom Mixed Media</option>
+            </select>
+
+            <!-- Description -->
+            <textarea name="description" rows="4"
+                placeholder="Describe your requirement..."
+                class="w-full border border-gray-300 p-3 rounded-xl focus:outline-none focus:border-roseAccent"></textarea>
+
+            <!-- Submit -->
+            <button type="submit"
+                class="w-full bg-roseAccent text-white py-3 rounded-xl hover:opacity-90 transition">
+                Send Request
+            </button>
+
+        </form>
+    </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-blush border-t border-roseSoft py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm text-darkText">
+        © 2026 Zara's Art Studio. All Rights Reserved.
+    </div>
+</footer>
+
+<!-- ================= SUCCESS POPUP ================= -->
+<div id="successPopup"
+     class="fixed inset-0 bg-black bg-opacity-40 hidden items-center justify-center z-50">
+
+    <div class="bg-white w-[90%] max-w-md p-8 rounded-3xl shadow-2xl text-center">
+
+        <h3 class="text-2xl font-heading text-darkHeading mb-4">
+            Thank You 💖
+        </h3>
+
+        <p class="text-darkText mb-6">
+            Thank you for your request. Our team will contact you soon.
+        </p>
+
+        <button onclick="closeSuccess()"
+            class="bg-roseAccent text-white px-8 py-3 rounded-full hover:opacity-90 transition">
+            OK
+        </button>
+
+    </div>
+</div>
+
+<script src="script.js" defer></script>
+
+
+
+</body>
+</html>
